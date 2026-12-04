@@ -1,4 +1,4 @@
-package semanticguard_test
+package semanticguard
 
 import "testing"
 
