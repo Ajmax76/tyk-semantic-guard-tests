@@ -11,18 +11,5 @@ Zero-dependency Go compliance suite for validating deterministic pre-hit guards 
 
 To use this suite in your Go project:
 
+```bash
 go get github.com/ajmax76/tyk-semantic-guard-tests
-
-Then, in your test file:
-
-package myplugin_test
-
-import (
-    "testing"
-    semanticguard "github.com/ajmax76/tyk-semantic-guard-tests"
-)
-
-func TestSemanticGuardCompliance(t *testing.T) {
-    guard := NewMyGuard() // implements semanticguard.CacheGuard
-    semanticguard.RunSemanticGuardSuite(t, guard)
-}
