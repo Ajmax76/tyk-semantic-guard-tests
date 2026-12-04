@@ -11,3 +11,18 @@ Zero-dependency Go compliance suite for validating deterministic pre-hit guards 
 
 ```bash
 go get [github.com/ajmax76/tyk-semantic-guard-tests](https://github.com/ajmax76/tyk-semantic-guard-tests)
+```
+
+```go
+package myplugin_test
+
+import (
+    "testing"
+    semanticguard "[github.com/ajmax76/tyk-semantic-guard-tests](https://github.com/ajmax76/tyk-semantic-guard-tests)"
+)
+
+func TestSemanticGuardCompliance(t *testing.T) {
+    guard := NewMyGuard() // implements semanticguard.CacheGuard
+    semanticguard.RunSemanticGuardSuite(t, guard)
+}
+```
